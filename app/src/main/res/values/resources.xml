@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">TextFlip</string>
+    <string name="count">Фразы · %1$d</string>
+    <string name="device_count">Фраз на устройстве • %1$s</string>
+    <string name="phrase_title">%1$s%2$s%3$s</string>
+    <string name="service_description">TextFlip читает текст активного поля для поиска сокращений и вычислений. Показывает варианты поверх клавиатуры и изменяет текст при выборе фразы или вводе команды. Обработка на устройстве. История сообщений не сохраняется. Отключить службу можно здесь.</string>
+    <item type="id" name="test_input"/>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#087566</item>
+        <item name="android:windowBackground">#F4F6F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">#F4F6F9</item>
+        <item name="android:statusBarColor">#F4F6F9</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
