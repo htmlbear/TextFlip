@@ -1,0 +1,17 @@
+.idea/
+.gradle/
+.kotlin/
+build/
+*.iml
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.csv
+*.db*
+*.log
+*.hprof
+.DS_Store
+*backup*.json
+TextFlip*.json
